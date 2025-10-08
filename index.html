@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Formularz</title>
+</head>
+<body>
+  <form>
+    <label>Imię:<br>
+      <input type="text" name="imie">
+    </label><br></br>
+
+    <label>Nazwisko:<br>
+      <input type="text" name="nazwisko">
+    </label><br><br>
+
+    <label>Data urodzenia:<br>
+      <input type="date" name="data_urodzenia">
+    </label><br><br>
+
+    <label>Nr tel:<br>
+      <input type="tel" name="nr_tel">
+    </label><br><br>
+
+    <label>Mail:<br>
+      <input type="email" name="mail">
+    </label><br><br>
+
+    <label>Wybierz lokalizację:<br>
+      <select name="lokalizacja">
+        <option value=""> Wybierz </option>
+        <option value="lazienki">Łazienki Królewskie</option>
+        <option value="palac">Pałac Kultury</option>
+        <option value="stadion">Stadion Narodowy</option>
+        <option value="muzeum">Muzeum W.P.</option>
+      </select>
+    </label><br><br>
+
+    <label>Płeć:<br>
+      <input type="radio" name="plec" value="M" checked> M<br>
+      <input type="radio" name="plec" value="K"> K<br>
+      <input type="radio" name="plec" value="NW"> NW
+    </label><br><br>
+
+    <label>Restauracje<br>
+      <input type="checkbox" name="jedzenie" value="pizza">Sushi<br>
+      <input type="checkbox" name="jedzenie" value="mcd"> McDonald<br>
+      <input type="checkbox" name="jedzenie" value="kfc"> KFC
+    </label><br><br>
+
+    <label>Życzenie specjalne:<br>
+      <textarea name="zyczenie"></textarea>
+    </label><br><br>
+
+    <button type="submit">Wyślij</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
